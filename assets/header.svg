@@ -1,18 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230">
   <style>
     .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
     .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-    .dot{animation:pulse 2.4s ease-in-out infinite}
-    @keyframes pulse{50%{opacity:.35}}
+
+    .bar{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow .7s cubic-bezier(.2,.8,.2,1) .1s forwards}
+    .in{opacity:0;animation:rise .8s cubic-bezier(.2,.8,.2,1) forwards}
+    .d1{animation-delay:.25s}
+    .d2{animation-delay:.45s}
+    .d3{animation-delay:.65s}
+
+    .cycle{opacity:0;animation:cycle 12s infinite both}
+    .c2{animation-delay:3s}
+    .c3{animation-delay:6s}
+    .c4{animation-delay:9s}
+
+    @keyframes grow{to{transform:scaleX(1)}}
+    @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    @keyframes cycle{
+      0%{opacity:0;transform:translateY(6px)}
+      4%{opacity:1;transform:none}
+      21%{opacity:1;transform:none}
+      25%{opacity:0;transform:translateY(-6px)}
+      100%{opacity:0}
+    }
   </style>
 
-  <rect x="0.5" y="0.5" width="899" height="219" rx="10" fill="#0d1117" stroke="#21262d"/>
+  <rect x="0.5" y="0.5" width="899" height="229" rx="10" fill="#0d1117" stroke="#21262d"/>
 
-  <rect x="56" y="62" width="28" height="3" rx="1.5" fill="#7ee787"/>
-  <text class="sans" x="54" y="120" font-size="54" font-weight="600" fill="#e6edf3" letter-spacing="-1">Skebzy</text>
-  <text class="sans" x="56" y="158" font-size="18" fill="#8b949e">Game systems, backend services and developer tools.</text>
+  <rect class="bar" x="56" y="58" width="32" height="3" rx="1.5" fill="#7ee787"/>
 
-  <circle class="dot" cx="694" cy="104" r="4" fill="#7ee787"/>
-  <text class="mono" x="706" y="108" font-size="12" fill="#6e7681" letter-spacing="1">CURRENTLY</text>
-  <text class="sans" x="844" y="134" font-size="15" fill="#c9d1d9" text-anchor="end">Systems programming in Rust</text>
+  <text class="sans in d1" x="54" y="118" font-size="54" font-weight="600" fill="#e6edf3" letter-spacing="-1">Skebzy</text>
+  <text class="sans in d2" x="56" y="154" font-size="18" fill="#8b949e">Game developer and backend engineer</text>
+
+  <g class="in d3">
+    <text class="mono" x="56" y="192" font-size="12" fill="#484f58" letter-spacing="1.5">FOCUS</text>
+  </g>
+  <text class="mono cycle"    x="116" y="192" font-size="13" fill="#7ee787">multiplayer game systems</text>
+  <text class="mono cycle c2" x="116" y="192" font-size="13" fill="#7ee787">backend services and APIs</text>
+  <text class="mono cycle c3" x="116" y="192" font-size="13" fill="#7ee787">developer tools</text>
+  <text class="mono cycle c4" x="116" y="192" font-size="13" fill="#7ee787">automation</text>
 </svg>
