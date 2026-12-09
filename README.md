@@ -1,18 +1,14 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Skebzy — game systems, backend services and developer tools" />
+  <img src="./assets/header.svg" width="100%" alt="Skebzy — game developer and backend engineer" />
 </p>
 
-I build multiplayer game systems, backend services and developer tools. Most of my work is in Lua, Rust, C++ and TypeScript.
+I'm a game developer and backend engineer. I mainly build multiplayer game systems and the backend services behind them, along with developer tools and automation.
 
-I prefer building things from the ground up, profiling them until they're fast, and keeping the code readable enough for someone else to pick up. Lately most of my time goes into systems programming with Rust.
+### What I do
 
-### Work
-
-| Area | Focus |
-| :-- | :-- |
-| Games | Multiplayer architecture, networking, gameplay scripting |
-| Backend | REST APIs, authentication, database design |
-| Tooling | Developer tools, automation, debugging and profiling |
+- **Game development**: multiplayer architecture, networking, gameplay systems and scripting
+- **Backend**: REST APIs, authentication, database design, performance tuning
+- **Tooling**: developer tools, automation, debugging and profiling
 
 ### Stack
 
@@ -23,6 +19,6 @@ I prefer building things from the ground up, profiling them until they're fast, 
 | **Databases** | PostgreSQL, MySQL, SQLite, MongoDB, Redis, Firebase, Supabase |
 | **Tooling** | Linux, Docker, Git, Bash, VS Code, Visual Studio |
 
-<br>
+### Currently
 
-<sub>Pinned repositories below are the best place to see what I'm working on.</sub>
+Learning systems programming with Rust.
